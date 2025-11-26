@@ -1,0 +1,43 @@
+# RStudio files
+.Rproj.user/
+.Rhistory
+.Rdata
+.Rprofile
+.DS_Store
+
+# renv (package management)
+renv/
+renv.lock
+
+# Data and credentials (sensitive information)
+data/
+credentials/
+*.csv
+*.tsv
+*.xlsx
+*.rds
+*.feather
+.env
+*.Renviron
+
+# Output and temporary files
+www/
+logs/
+temp/
+cache/
+*.log
+*.tmp
+*.bak
+
+# Packages and build artifacts
+*.tar.gz
+*.zip
+*.tgz
+*.o
+*.so
+*.dll
+*.class
+
+# IDE-specific files (if not using RStudio)
+.vscode/
+.idea/
